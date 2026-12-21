@@ -1,5 +1,5 @@
 {
-  "client_id": "https://cdn.jsdelivr.net/gh/Jumaboy91/kimi-oauth-client-metadata@v1/client-metadata.json",
+  "client_id": "https://cdn.jsdelivr.net/gh/Jumaboy91/kimi-oauth-client-metadata@main/client-metadata.json",
   "client_name": "Kimi Work",
   "client_uri": "https://www.kimi.com/code",
   "redirect_uris": [
